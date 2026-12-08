@@ -191,3 +191,5 @@ of LLM Agents*, ACL 2024. Cite it if you use these results.
 [evalstack](https://github.com/mohammadi-hadi/evalstack) is the map of these
 eleven evaluation tools: what each one measures, what it found on real data,
 and the two chains that run end to end.
+
+Written by [Hadi Mohammadi](https://mohammadi.cv).
