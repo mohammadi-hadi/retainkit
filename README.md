@@ -41,7 +41,7 @@ At 2,048 tokens, 8.9% of the conversation:
 | `head_tail` | no | 8.2% | 6.9–9.6% | 8.2% |
 | `recency` | no | 7.7% | 6.4–9.0% | 7.7% |
 
-A sliding window at this budget answers 7.7% of what it could. Reading the
+A sliding window at this budget keeps the evidence for 7.7% of questions. Reading the
 question first takes that to 59.5% for the same money. Put the other way: a
 window needs 16,384 tokens to reach the 50% that retrieval reaches at 1,024.
 
